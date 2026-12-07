@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /resources/*.pdf
+
+Sitemap: https://return-on-failure.com/sitemap.xml

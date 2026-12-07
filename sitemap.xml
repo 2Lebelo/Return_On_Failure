@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://return-on-failure.com/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://return-on-failure.com/resources/books_bowl.PNG</image:loc></image:image>
+    <image:image><image:loc>https://return-on-failure.com/resources/Return_To_Failure_cover.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://return-on-failure.com/resources/Workbook.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://return-on-failure.com/resources/Hearing_The_Shepherds_voice.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://return-on-failure.com/resources/Author.PNG</image:loc></image:image>
+  </url>
+</urlset>
